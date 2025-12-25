@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Dark Industrial Theme Palette */
+
+  /* Primary Backgrounds */
+  --bg-main: #0a0a0a;
+  /* Deep Black */
+  --bg-secondary: #121212;
+  /* Dark Charcoal */
+  --bg-card: #1e1e1e;
+  /* Card Background */
+
+  /* Text Colors */
+  --text-main: #e5e5e5;
+  /* Off-white for readability */
+  --text-muted: #a3a3a3;
+  /* Light Grey */
+  --text-accent: #ffffff;
+  /* Pure White for headings */
+
+  /* Brand Colors */
+  --primary: #ffffff;
+  /* White for contrast */
+  --secondary: #3b82f6;
+  /* Royal Blue - Modern & Trust */
+  --accent: #f59e0b;
+  /* Amber/Gold - Industrial & Premium */
+
+  /* UI Elements */
+  --border-color: #333333;
+
+  /* Typography */
+  --font-heading: 'Montserrat', system-ui, sans-serif;
+  --font-body: 'Roboto', system-ui, sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 8rem;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--text-accent);
+}
+
+a {
+  transition: color 0.2s ease;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-main);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.section {
+  padding: 5rem 0;
+}
